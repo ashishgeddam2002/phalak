@@ -106,7 +106,7 @@ footer{background:var(--k);color:#fff;padding:32px 0}footer p{margin:0}
 
 <script>{
 // OWNER: put your WhatsApp number here with country code and no + or spaces, e.g. "91XXXXXXXXXX".
-const WHATSAPP="";
+const WHATSAPP="919519588877";
 const $=i=>document.getElementById(i),y='#ffcb1f',w='#fff';
 const T={
 sweets:['Sweet shop','Fresh sweets made every morning','#1c3fae','#c4161c',[['Motichoor laddu, 500 g','₹240'],['Kaju katli, 500 g','₹520'],['Samosa, plate of two','₹40']],'8 am to 10 pm',`<g fill="${y}"><circle cx="18" cy="42" r="11"/><circle cx="46" cy="42" r="11"/><circle cx="32" cy="22" r="11"/><circle cx="32" cy="42" r="9"/></g><path d="M4 52h56l-7 8H11z" fill="${w}"/>`],
@@ -129,7 +129,7 @@ $('msg').value=['Namaste Phalak, I want a website.','','Shop: '+(v('shop')||'(na
 if(WHATSAPP)$('send').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent($('msg').value)};
 $('how').textContent=WHATSAPP?'This opens WhatsApp with the message ready. Nothing is ordered until we both agree the price.':'WhatsApp ordering is not open yet. You can copy this message and keep it ready.';
 $('send').hidden=!WHATSAPP;
-if(WHATSAPP){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP;a.textContent='+'+WHATSAPP;$('num').append('WhatsApp: ',a);$('num').hidden=false}
+if(WHATSAPP){const a=document.createElement('a');a.href='https://wa.me/'+WHATSAPP;a.textContent='+91 95195 88877';$('num').append('WhatsApp: ',a);$('num').hidden=false}
 for(const i of['shop','area'])$(i).addEventListener('input',draw);
 $('trade').addEventListener('change',()=>{draw();roll()});
 for(const i of['pack','care','photos','notes'])$(i).addEventListener('input',msg);
